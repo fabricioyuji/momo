@@ -509,7 +509,7 @@ const pObs=new IntersectionObserver(e=>{
       pObs.disconnect();
     }
   });
-},{threshold:.3});
+},{threshold:0,rootMargin:'0px 0px -60% 0px'});
 pObs.observe(document.getElementById('proposal'));
 
 /* ── PARTICLES ── */
